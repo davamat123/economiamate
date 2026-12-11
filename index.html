@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Economia Matemática · Mestrado em Economia Aplicada · UNICV</title>
+<meta name="description" content="Página da unidade curricular Economia Matemática: aulas, materiais, fichas e datas de avaliação.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topo">
+  <div class="wrap topo-in">
+    <a class="marca" href="#inicio">
+      <span class="marca-sig">∂</span>
+      <span><b id="uc-nome">Economia Matemática</b><small id="uc-ano">2026/2027</small></span>
+    </a>
+    <nav class="menu" aria-label="Secções">
+      <a href="#aulas">Aulas</a>
+      <a href="#avaliacao">Avaliação</a>
+      <a href="#calendario">Calendário</a>
+      <a href="#programa">Programa</a>
+      <a href="#bibliografia">Bibliografia</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="sobre" id="uc-curso">Mestrado em Economia Aplicada</p>
+        <h1>Economia<br>Matemática</h1>
+        <p class="hero-sub" id="uc-escola"></p>
+        <dl class="ficha-uc" id="ficha-uc"></dl>
+      </div>
+      <aside class="proximo" id="proximo" aria-live="polite"></aside>
+    </div>
+  </section>
+
+  <section class="wrap bloco" id="avisos-sec">
+    <h2>Avisos</h2>
+    <div id="avisos" class="avisos"></div>
+  </section>
+
+  <section class="wrap bloco" id="aulas">
+    <div class="titulo-linha">
+      <h2>Aulas e materiais</h2>
+      <div class="filtros">
+        <input id="pesquisa" type="search" placeholder="Procurar (ex.: matrizes, ficha 4)" aria-label="Procurar materiais">
+        <div class="chips" id="chips" role="group" aria-label="Filtrar por tipo"></div>
+      </div>
+    </div>
+    <div id="lista-aulas" class="aulas"></div>
+    <p id="sem-resultados" class="vazio" hidden>Nenhum material encontrado.</p>
+  </section>
+
+  <section class="wrap bloco" id="avaliacao">
+    <h2>Avaliação</h2>
+    <div class="aval-grid">
+      <div id="avaliacoes" class="aval-cards"></div>
+      <div class="formula">
+        <p class="rot">Classificação final (0–20)</p>
+        <p class="eq">CF = 0,25·T1 + 0,25·T2 + 0,10·PT + 0,40·PF</p>
+        <p>Aprovação: CF ≥ 10 valores e pelo menos 8 valores na prova final; caso contrário, exame de recurso (Regulamento de Avaliação da UNICV).</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap bloco" id="calendario">
+    <h2>Calendário</h2>
+    <div class="tabela-wrap">
+      <table class="cal">
+        <thead><tr><th>Data</th><th>O quê</th><th>Detalhes</th></tr></thead>
+        <tbody id="cal-corpo"></tbody>
+      </table>
+    </div>
+    <p class="nota">Datas marcadas “a confirmar” serão atualizadas aqui assim que forem fixadas. <a href="#" id="ics">Adicionar avaliações ao meu calendário (.ics)</a></p>
+  </section>
+
+  <section class="wrap bloco" id="programa">
+    <h2>Programa</h2>
+    <div class="prog-grid">
+      <ol id="plano" class="plano"></ol>
+      <div>
+        <h3>Documentos gerais</h3>
+        <ul id="documentos" class="docs"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap bloco" id="bibliografia">
+    <h2>Bibliografia</h2>
+    <div class="bib-grid">
+      <div><h3>Principal</h3><ol id="bib-principal" class="bib"></ol></div>
+      <div><h3>Complementar e exercícios</h3><ol id="bib-comp" class="bib"></ol></div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap" id="rodape"></div>
+</footer>
+
+<script src="dados/curso.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
